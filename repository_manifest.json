@@ -1,0 +1,235 @@
+{
+  "repository": "behavioral-research-methods-code",
+  "organization": "Content-Catalyst-LLC",
+  "series_title": "Behavioral Research Methods",
+  "kind": "article-map",
+  "description": "Companion repository for behavioral research methods, experiments, measurement, causal inference, statistics, computation, replication, open science, and research ethics.",
+  "generated_at": "2026-06-21T05:37:50+00:00",
+  "upgrade_tag": "behavioral-science-upgrade-20260621-003706",
+  "standard": "sustainable-catalyst-article-map-code-repo-v2",
+  "article_count": 33,
+  "article_root": "articles/",
+  "shared_root": "_shared/",
+  "default_article_layers": [
+    "python",
+    "r",
+    "julia",
+    "sql",
+    "haskell",
+    "rust",
+    "go",
+    "c",
+    "cpp",
+    "fortran",
+    "java",
+    "typescript",
+    "prolog",
+    "notebooks",
+    "docs",
+    "data",
+    "outputs",
+    "tests"
+  ],
+  "calculator_layer_required": true,
+  "articles": [
+    {
+      "slug": "what-are-behavioral-research-methods",
+      "title": "What Are Behavioral Research Methods?",
+      "summary": "A foundational article on studying behavior empirically.",
+      "path": "articles/what-are-behavioral-research-methods/"
+    },
+    {
+      "slug": "observing-measuring-and-explaining-behavior",
+      "title": "Observing, Measuring, and Explaining Behavior",
+      "summary": "From observation to mechanism and evidence.",
+      "path": "articles/observing-measuring-and-explaining-behavior/"
+    },
+    {
+      "slug": "research-questions-in-behavioral-science",
+      "title": "Research Questions in Behavioral Science",
+      "summary": "Asking testable behavioral questions.",
+      "path": "articles/research-questions-in-behavioral-science/"
+    },
+    {
+      "slug": "mechanisms-outcomes-and-context",
+      "title": "Mechanisms, Outcomes, and Context",
+      "summary": "Clarifying what changes, why, where, and for whom.",
+      "path": "articles/mechanisms-outcomes-and-context/"
+    },
+    {
+      "slug": "correlation-causation-and-behavioral-evidence",
+      "title": "Correlation, Causation, and Behavioral Evidence",
+      "summary": "Distinguishing association from causal effect.",
+      "path": "articles/correlation-causation-and-behavioral-evidence/"
+    },
+    {
+      "slug": "external-validity-and-real-world-behavior",
+      "title": "External Validity and Real-World Behavior",
+      "summary": "Generalizing behavioral evidence across settings.",
+      "path": "articles/external-validity-and-real-world-behavior/"
+    },
+    {
+      "slug": "laboratory-experiments",
+      "title": "Laboratory Experiments",
+      "summary": "Controlled studies of behavior and mechanism.",
+      "path": "articles/laboratory-experiments/"
+    },
+    {
+      "slug": "field-experiments",
+      "title": "Field Experiments",
+      "summary": "Testing behavior in real-world contexts.",
+      "path": "articles/field-experiments/"
+    },
+    {
+      "slug": "randomized-controlled-trials",
+      "title": "Randomized Controlled Trials",
+      "summary": "Treatment assignment, controls, and causal claims.",
+      "path": "articles/randomized-controlled-trials/"
+    },
+    {
+      "slug": "natural-experiments",
+      "title": "Natural Experiments",
+      "summary": "Quasi-experimental evidence from real-world variation.",
+      "path": "articles/natural-experiments/"
+    },
+    {
+      "slug": "ab-testing",
+      "title": "A/B Testing",
+      "summary": "Digital experiments and product/policy evaluation.",
+      "path": "articles/ab-testing/"
+    },
+    {
+      "slug": "treatment-effects-and-control-groups",
+      "title": "Treatment Effects and Control Groups",
+      "summary": "Estimating behavioral impact.",
+      "path": "articles/treatment-effects-and-control-groups/"
+    },
+    {
+      "slug": "behavioral-observation",
+      "title": "Behavioral Observation",
+      "summary": "Observing action without relying only on self-report.",
+      "path": "articles/behavioral-observation/"
+    },
+    {
+      "slug": "surveys-and-self-report",
+      "title": "Surveys and Self-Report",
+      "summary": "Measuring beliefs, attitudes, intentions, and experiences.",
+      "path": "articles/surveys-and-self-report/"
+    },
+    {
+      "slug": "behavioral-tasks-and-instruments",
+      "title": "Behavioral Tasks and Instruments",
+      "summary": "Experimental tasks, measures, and validity.",
+      "path": "articles/behavioral-tasks-and-instruments/"
+    },
+    {
+      "slug": "administrative-data",
+      "title": "Administrative Data",
+      "summary": "Public and institutional records for behavioral analysis.",
+      "path": "articles/administrative-data/"
+    },
+    {
+      "slug": "digital-trace-data",
+      "title": "Digital Trace Data",
+      "summary": "Behavioral data from platforms and digital systems.",
+      "path": "articles/digital-trace-data/"
+    },
+    {
+      "slug": "wearables-sensors-and-passive-measurement",
+      "title": "Wearables, Sensors, and Passive Measurement",
+      "summary": "Behavioral measurement from devices and environments.",
+      "path": "articles/wearables-sensors-and-passive-measurement/"
+    },
+    {
+      "slug": "measurement-error-and-construct-validity",
+      "title": "Measurement Error and Construct Validity",
+      "summary": "When measures fail to capture the intended concept.",
+      "path": "articles/measurement-error-and-construct-validity/"
+    },
+    {
+      "slug": "causal-inference-in-behavioral-research",
+      "title": "Causal Inference in Behavioral Research",
+      "summary": "Frameworks for credible behavioral causal claims.",
+      "path": "articles/causal-inference-in-behavioral-research/"
+    },
+    {
+      "slug": "difference-in-differences",
+      "title": "Difference-in-Differences",
+      "summary": "Comparing treated and control groups over time.",
+      "path": "articles/difference-in-differences/"
+    },
+    {
+      "slug": "regression-discontinuity",
+      "title": "Regression Discontinuity",
+      "summary": "Causal inference around cutoff rules.",
+      "path": "articles/regression-discontinuity/"
+    },
+    {
+      "slug": "instrumental-variables",
+      "title": "Instrumental Variables",
+      "summary": "Using instruments to isolate causal variation.",
+      "path": "articles/instrumental-variables/"
+    },
+    {
+      "slug": "mediation-and-mechanism-testing",
+      "title": "Mediation and Mechanism Testing",
+      "summary": "Testing pathways from intervention to outcome.",
+      "path": "articles/mediation-and-mechanism-testing/"
+    },
+    {
+      "slug": "regression-models-in-behavioral-science",
+      "title": "Regression Models in Behavioral Science",
+      "summary": "Statistical modeling for behavioral outcomes.",
+      "path": "articles/regression-models-in-behavioral-science/"
+    },
+    {
+      "slug": "logistic-models-for-behavioral-outcomes",
+      "title": "Logistic Models for Behavioral Outcomes",
+      "summary": "Binary outcomes, uptake, compliance, and choice.",
+      "path": "articles/logistic-models-for-behavioral-outcomes/"
+    },
+    {
+      "slug": "bayesian-behavioral-modeling",
+      "title": "Bayesian Behavioral Modeling",
+      "summary": "Uncertainty, priors, hierarchical models, and behavior.",
+      "path": "articles/bayesian-behavioral-modeling/"
+    },
+    {
+      "slug": "agent-based-behavioral-simulation",
+      "title": "Agent-Based Behavioral Simulation",
+      "summary": "Simulating heterogeneous agents and emergent behavior.",
+      "path": "articles/agent-based-behavioral-simulation/"
+    },
+    {
+      "slug": "network-analysis",
+      "title": "Network Analysis",
+      "summary": "Social structure, diffusion, and influence.",
+      "path": "articles/network-analysis/"
+    },
+    {
+      "slug": "machine-learning-and-behavioral-prediction",
+      "title": "Machine Learning and Behavioral Prediction",
+      "summary": "Predictive modeling and its limits.",
+      "path": "articles/machine-learning-and-behavioral-prediction/"
+    },
+    {
+      "slug": "replication-crisis-and-behavioral-science",
+      "title": "Replication Crisis and Behavioral Science",
+      "summary": "Research quality, false positives, and reliability.",
+      "path": "articles/replication-crisis-and-behavioral-science/"
+    },
+    {
+      "slug": "pre-registration",
+      "title": "Pre-Registration",
+      "summary": "Planning hypotheses, methods, and analysis before data collection.",
+      "path": "articles/pre-registration/"
+    },
+    {
+      "slug": "meta-analysis",
+      "title": "Meta-Analysis",
+      "summary": "Combining evidence across studies.",
+      "path": "articles/meta-analysis/"
+    }
+  ],
+  "responsible_use": "Educational and research-scaffolding examples only; not operational guidance without validation and ethical review."
+}
